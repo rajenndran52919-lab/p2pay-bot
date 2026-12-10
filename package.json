@@ -1,0 +1,12 @@
+{
+  "name": "p2pay-trdx-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot with English and Hindi auto-replies",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
